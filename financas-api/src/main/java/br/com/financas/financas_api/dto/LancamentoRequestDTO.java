@@ -15,7 +15,7 @@ public record LancamentoRequestDTO(
         BigDecimal valor,
 
         @NotNull(message = "Data é obrigatória")
-        @PastOrPresent(message = "Data não pode ser no futuro")
+        @FutureOrPresent(message = "Data não pode ser no passado")
         LocalDate data,
 
         @NotNull(message = "Tipo é obrigatório")
